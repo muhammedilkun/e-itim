@@ -1,0 +1,16 @@
+def asal_mi(sayi):
+    if sayi < 2:
+        return False
+    for i in range(2, sayi):
+        if sayi % i == 0:
+            return False
+    return True
+
+limit = int(input("Bir sayı girin: "))
+sonuc_listesi = [] 
+
+for x in range(2, limit + 1):
+    if asal_mi(x):
+        sonuc_listesi.append(x)
+print("Asal sayılar şunlar:")
+print(sonuc_listesi)
